@@ -25,10 +25,6 @@
 			]
 		},
 		{
-<<<<<<< HEAD
-			"Name": "BinkMedia",
-			"Enabled": true
-=======
 			"Name": "AlembicImporter",
 			"Enabled": false
 		},
@@ -39,15 +35,12 @@
 		{
 			"Name": "AndroidMedia",
 			"Enabled": false
->>>>>>> main
 		},
 		{
 			"Name": "AndroidMoviePlayer",
 			"Enabled": false
 		},
 		{
-<<<<<<< HEAD
-=======
 			"Name": "OnlineSubsystemGooglePlay",
 			"Enabled": false,
 			"SupportedTargetPlatforms": [
@@ -115,48 +108,12 @@
 			"Enabled": false
 		},
 		{
->>>>>>> main
 			"Name": "AppleMoviePlayer",
 			"Enabled": false
 		},
 		{
-<<<<<<< HEAD
-			"Name": "MediaCompositing",
-			"Enabled": false
-		},
-		{
-			"Name": "MediaPlate",
-			"Enabled": false
-		},
-		{
-			"Name": "APVDecoderElectra",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64"
-			]
-		},
-		{
-			"Name": "AndroidCamera",
-			"Enabled": true
-		},
-		{
-			"Name": "MJPEGDecoderElectra",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64"
-			]
-		},
-		{
-			"Name": "MediaFrameworkUtilities",
-			"Enabled": true
-		},
-		{
-			"Name": "MediaProfile",
-			"Enabled": true
-=======
 			"Name": "GooglePAD",
 			"Enabled": false
->>>>>>> main
 		}
 	]
 }
